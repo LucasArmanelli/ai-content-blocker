@@ -1,0 +1,34 @@
+{
+  "manifest_version": 3,
+  "name": "Sem IA – AI Image Flagger",
+  "version": "0.1.0",
+  "description": "Marca ou esconde imagens com metadados de geração por IA (C2PA, XMP, PNG text, EXIF).",
+  "permissions": [
+    "storage"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "<all_urls>"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "css": [
+        "content.css"
+      ],
+      "run_at": "document_idle",
+      "all_frames": true
+    }
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Sem IA"
+  }
+}
