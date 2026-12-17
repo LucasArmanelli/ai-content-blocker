@@ -28,6 +28,7 @@ O Chrome e o Brave não instalam extensões direto de um link; por isso é preci
 - Decodificador real de SynthID (não é público); só menções a SynthID nos metadados.
 - Vídeos.
 - Imagens de fundo definidas por CSS.
+- Ocultar threads de respostas caça-engajamento no X.
 
 Imagens de IA sem metadados (removidos ou nunca gravados) não são detectadas.
 
